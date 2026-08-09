@@ -25,9 +25,6 @@ import java.util.Scanner;
  *   </li>
  *   <li>Repeat the menu until the user chooses to quit.</li>
  * </ol>
- * 
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class WarehouseApp {
     /** Shared Warehouse inventory used by all menu actions. */
