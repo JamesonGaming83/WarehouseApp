@@ -1,9 +1,6 @@
 
 /**
  * Thrown when trying to check in a tool that is not currently checked out.
- *
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class ToolNotCheckedOutException extends ToolException {
     /**
