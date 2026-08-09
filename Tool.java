@@ -25,9 +25,6 @@
  *   <li><b>subCategory</b> — Optional more specific classification.</li>
  *   <li><b>department</b> — Department responsible for tool.</li>
  * </ul>
- *
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 
 public class Tool {
