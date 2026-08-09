@@ -1,6 +1,5 @@
-PROJECT TITLE: Lab - 16 Final Programming Project
+# WarehouseApp
 VERSION or DATE: 12/14/25
-AUTHORS: Ryan Reeder
 
 PURPOSE OF PROJECT:
     This project is a console-based warehouse tool-tracking system called WarehouseApp. It allows a user to maintain an inventory of tools by adding them, viewing them in different 
