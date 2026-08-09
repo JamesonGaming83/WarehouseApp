@@ -12,9 +12,6 @@ import java.util.ArrayList;
  * <ul>
  *   <li><b>inventory</b> — Stores all Tool objects, including subclasses.</li>
  * </ul>
- *
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class Warehouse {
     // instance variables
