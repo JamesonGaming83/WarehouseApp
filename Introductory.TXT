@@ -1,0 +1,56 @@
+PROJECT TITLE: Lab - 16 Final Programming Project
+VERSION or DATE: 12/14/25
+AUTHORS: Ryan Reeder
+
+PURPOSE OF PROJECT:
+    This project is a console-based warehouse tool-tracking system called WarehouseApp. It allows a user to maintain an inventory of tools by adding them, viewing them in different 
+    filtered lists, and searching them by asset ID. It supports a simple “checked-out vs. available” workflow, so the warehouse can track what’s currently out in the field. The program 
+    functionality includes creating tool objects, warehouse inventory manager, and an application UI. The tool object information stored in the program includes: Tool Name, Asset ID, Model, 
+    Serial Number Brand, Dollar Value, Category, Subcategory (optional), Department, Location of where tool is stored, and Status.
+
+User Interface (UI) methods:
+    In the code, WarehouseApp.java stores the inventory of the assets in an Tool ArrayList. The user uses the provided UI methods which include:
+    1. addTool() adds a tool object to the Tool ArrayList
+    2. findToolByAsset() finds a one specific tool object by typing in tools object asset
+    3. checkOutTool() changes the tools object checkedOut boolean to true
+    4. checkInTool() changes the tool's object checkedOut boolean to false
+    5. listing methods (listAllTools() prints the Tool's ArrayList
+    6. listAvailableTools() prints the Tool's ArrayList with tool object's checkedOut set to false
+    7. listCheckedOutTools() prints the Tool's ArrayList with tool's object checkedOut set to true.
+    
+When a user enters an invalid asset ID or attempts an invalid action, like checking out a tool that’s already checked out, the code uses custom (non-Java) exceptions 
+to clearly signal the error. WarehouseApp drives everything - it shows the menus, reads input with a Scanner, creates either a Tool or PowerTool object based on the user’s choice, 
+calls the Warehouse methods, and catches ToolException to print friendly error messages instead of crashing.
+
+Purpose of each structure/class (where it appears):
+    Tool (Tool.java): Base class representing a general warehouse tool and its shared data including asset ID, name/brand/model, serial number, description, value, location, 
+    category/subcategory, department, and checked-out status. 
+              
+        PowerTool (PowerTool.java): Specialized tool type that inherits from Tool and adds power-specific details (voltage, isCordless).
+
+    Warehouse (Warehouse.java): Inventory manager/service class which owns the main data structure ArrayList<Tool> inventory and enforces rules for finding, check-out, and check-in.
+
+    WarehouseApp (WarehouseApp.java): The user interface / driver program. Runs the menu loop, gathers user input, constructs Tool/PowerTool, calls Warehouse, and handles 
+    errors by catching custom exceptions.
+
+    ToolException (hierarchy): Custom checked exceptions used to enforce and report invalid states/requests including:
+
+        ToolException (ToolException.java): Base exception for all tool-related errors.
+
+        ToolNotFoundException (ToolNotFoundException.java): Asset ID doesn’t exist in inventory.
+
+        ToolAlreadyCheckedOutException (ToolAlreadyCheckedOutException.java): Attempt to check out a tool that is already checked out.
+
+        ToolNotCheckedOutException (ToolNotCheckedOutException.java): Attempt to check in a tool that isn’t checked out.
+
+Project requirements of Inheritance, Polymorphism, and Exceptions appear in this project in the following places:
+
+    Inheritance is implemeted in the PowerTool class because it is a child of Tool. Children of ToolException include ToolNotFoundException, ToolAlreadyCheckedOutException, 
+    and ToolNotCheckedOutException. WarehouseApp creates both new Tool objects and new PowerTool objects and passes them into the same system (WarehouseApp.java), demonstrating 
+    that the program operates on the base type while supporting child types.
+
+    Polymorphism is in WarehouseApp. It is used by storing tool and powertool objects in the Tool ArrayList. Tool and PowerTool objects are treated uniformly as Tool references.
+
+    Exceptions - I created my own exceptions for this program. They include custom exception classes: ToolException, ToolNotFoundException, ToolAlreadyCheckedOutException, ToolNotCheckedOutException 
+    (all in their own *.java files). They’re thrown from Warehouse methods like findToolByAsset, checkOutTool, checkInTool and are caught/handled in the UI (catch (ToolException e) 
+    inside WarehouseApp.java).
