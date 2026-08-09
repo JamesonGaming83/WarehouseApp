@@ -14,9 +14,6 @@
  * This class is mainly used for inventory organization and reporting; check-in/check-out
  * behavior is inherited from {@link Tool}.
  * </p>
- *
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class PowerTool extends Tool {
     /** Nominal operating voltage (e.g., 18, 20, 120). */
