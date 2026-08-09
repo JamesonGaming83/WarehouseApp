@@ -1,8 +1,5 @@
 /**
  * Generic exception related to tool operations in the warehouse.
- * 
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class ToolException extends Exception {
     /**
