@@ -1,9 +1,5 @@
 # Warehouse Tool Tracking System
-
-**Project:** Lab 16 – Final Programming Project
 **Version:** December 14, 2025
-**Author:** Ryan Reeder
-**Language:** Java
 
 ## About the Project
 
@@ -321,30 +317,3 @@ java WarehouseApp
 ```
 
 The WarehouseApp console menu will then appear and allow the user to manage the tool inventory.
-
----
-
-## Project Concepts Demonstrated
-
-This project demonstrates the use of:
-
-* Java classes and objects
-* Object-oriented programming
-* Inheritance
-* Polymorphism
-* Custom exceptions
-* Exception handling with `try` and `catch`
-* `ArrayList`
-* User input with `Scanner`
-* Boolean state management
-* Console-based user interfaces
-* Class hierarchies
-* Inventory management logic
-
----
-
-## Author
-
-**Ryan Reeder**
-
-Created as the **Lab 16 Final Programming Project**.
