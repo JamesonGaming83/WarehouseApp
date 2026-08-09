@@ -1,8 +1,5 @@
 /**
  * Thrown when a tool with a given asset ID cannot be found.
- * 
- * @author Ryan Reeder
- * @version Lab - 16 Final Programming Project
  */
 public class ToolNotFoundException extends ToolException {
     /**
