@@ -65,6 +65,35 @@ Instead of allowing these errors to crash the program, `WarehouseApp` catches th
 
 ---
 
+## Running the Project
+
+### Requirements
+
+* Java Development Kit (JDK)
+* A Java IDE or command-line environment
+
+The project can be opened in a Java-compatible IDE such as BlueJ, IntelliJ IDEA, Eclipse, or Visual Studio Code with Java support.
+
+### Compile
+
+From the project's source directory:
+
+```bash
+javac *.java
+```
+
+### Run
+
+After compiling the project:
+
+```bash
+java WarehouseApp
+```
+
+---
+
+The WarehouseApp console menu will then appear and allow the user to manage the tool inventory.
+
 ## Program Structure
 
 The project is divided into multiple Java classes, with each class having a specific responsibility.
@@ -289,31 +318,4 @@ WarehouseApp/
 └── .gitignore
 ```
 
----
 
-## Running the Project
-
-### Requirements
-
-* Java Development Kit (JDK)
-* A Java IDE or command-line environment
-
-The project can be opened in a Java-compatible IDE such as BlueJ, IntelliJ IDEA, Eclipse, or Visual Studio Code with Java support.
-
-### Compile
-
-From the project's source directory:
-
-```bash
-javac *.java
-```
-
-### Run
-
-After compiling the project:
-
-```bash
-java WarehouseApp
-```
-
-The WarehouseApp console menu will then appear and allow the user to manage the tool inventory.
